@@ -1,0 +1,149 @@
+:root {
+    --cor-primaria: #007BFF;
+    --cor-secundaria: #28a745;
+    --cor-fundo: #f8f9fa;
+    --cor-texto: #343a40;
+    --cor-fundo-secao: #ffffff;
+    --cor-fundo-cabecalho: #e9ecef;
+    --cor-borda: #dee2e6;
+    --sombra-padrao: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px; 
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+
+    
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    gap: 30px;
+}
+
+
+section {
+    width: 100%;
+    max-width: 1000px;
+    padding: 30px;
+    background-color: var(--cor-fundo-secao);
+    box-shadow: var(--sombra-padrao);
+    border-radius: 8px;
+    box-sizing: border-box; 
+}
+
+
+h1, h2, h3 {
+    color: var(--cor-primaria);
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+#midia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+iframe {
+    max-width: 100%;
+    border-radius: 8px;
+    border: none;
+    box-shadow: var(--sombra-padrao);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 25px 0;
+    font-size: 1em;
+    box-shadow: var(--sombra-padrao);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+th {
+    background-color: var(--cor-fundo-cabecalho);
+    font-weight: bold;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+#feedback {
+    background-color: var(--cor-fundo-cabecalho);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+button {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
